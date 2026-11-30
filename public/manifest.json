@@ -1,0 +1,14 @@
+{
+  "metanet": {
+    "trust": {
+      "name": "1sat.app",
+      "note": "handles and mailboxes for 1sat.app",
+      "publicKey": "030e95ac0b7d11ba94bd5297dd5b3f68023c5f91d726df29b85cdaaa83465053ef"
+    },
+    "handles": {
+      "version": "1.0",
+      "resolve": "https://id.1sat.app/.well-known/metanet-handles/resolve",
+      "search": "https://id.1sat.app/.well-known/metanet-handles/search"
+    }
+  }
+}
